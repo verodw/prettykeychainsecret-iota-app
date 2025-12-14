@@ -9,7 +9,7 @@ import { createNetworkConfig } from "@iota/dapp-kit"
 
 // Package IDs
 export const DEVNET_PACKAGE_ID = "0x60cc7119c2418cd870138e9df1acd0f36bafd760a524b532575cdef1911d23cb"
-export const TESTNET_PACKAGE_ID = "0x60cc7119c2418cd870138e9df1acd0f36bafd760a524b532575cdef1911d23cb"
+export const TESTNET_PACKAGE_ID = "0x5e50cf8af790e74055b448c9147abc9060bb948710c825af4842c766abea5671"
 export const MAINNET_PACKAGE_ID = ""
 
 // Network configuration
