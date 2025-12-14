@@ -1,5 +1,5 @@
-# Pizza Box
-A simple IOTA dApp to understand about Move object concept with pizza and pizza box analogy.
+# Pretty Keychain Secret
+A simple IOTA dApp to understand about Move object concept with doll and doll box analogy.
 
 
 ## 📍 Contract Address
